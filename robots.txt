@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://BCGOPSC.github.io/landing-page-dec-30-2026/sitemap.xml
