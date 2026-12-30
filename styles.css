@@ -1,0 +1,109 @@
+:root {
+      color-scheme: light dark;
+      --bg-1: #f7f9fc;
+      --bg-2: #e9eefb;
+      --card: #ffffff;
+      --text: #16181d;
+      --muted: #5b6472;
+      --border: #d7dce6;
+      --accent: #3b62f6;
+      --focus: #1f3fd0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-1: #0d1017;
+        --bg-2: #151b26;
+        --card: #161b25;
+        --text: #f2f4f8;
+        --muted: #a2acbd;
+        --border: #2a3242;
+        --accent: #7d99ff;
+        --focus: #adc0ff;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { height: 100%; }
+
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(160deg, var(--bg-1), var(--bg-2));
+      line-height: 1.5;
+    }
+
+    main {
+      width: 100%;
+      max-width: 34rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: clamp(24px, 5vw, 40px);
+      box-shadow: 0 18px 40px rgba(15, 25, 45, 0.08);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 6vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      overflow-wrap: anywhere;
+    }
+
+    p {
+      margin: 0 auto;
+      max-width: 28rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .field {
+      margin-top: 28px;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    input {
+      width: 100%;
+      padding: 12px 14px;
+      font: inherit;
+      font-size: 1rem;
+      color: var(--text);
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: border-color 120ms ease, box-shadow 120ms ease;
+    }
+
+    input::placeholder { color: var(--muted); opacity: 0.75; }
+
+    input:focus-visible {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent);
+    }
+
+    .hint {
+      margin-top: 10px;
+      font-size: 0.8125rem;
+      color: var(--muted);
+      text-align: left;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      input { transition: none; }
+    }
