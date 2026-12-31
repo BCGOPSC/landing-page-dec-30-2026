@@ -1,63 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://beaufortscgop.com/contact/</loc>
-    <lastmod>2026-12-31T18:17:52.811Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://beaufortscgop.com/events/2027-q1-business-meeting/</loc>
-    <lastmod>2026-12-31T18:17:44.945Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://beaufortscgop.com/getinvolved/</loc>
-    <lastmod>2026-12-31T18:17:36.670Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://beaufortscgop.com/</loc>
-    <lastmod>2026-12-31T18:17:28.213Z</lastmod>
+    <lastmod>2026-12-31T18:52:59.489Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://beaufortscgop.com/voter-center/</loc>
-    <lastmod>2026-12-31T13:50:03.471Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://beaufortscgop.com/joinus/</loc>
-    <lastmod>2026-12-31T13:49:56.755Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://beaufortscgop.com/issues/</loc>
-    <lastmod>2026-12-31T13:49:50.212Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://beaufortscgop.com/events/</loc>
-    <lastmod>2026-12-31T13:49:30.500Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://beaufortscgop.com/elected-officials/</loc>
-    <lastmod>2026-12-31T13:49:23.625Z</lastmod>
+    <loc>https://beaufortscgop.com/contact/</loc>
+    <lastmod>2026-12-31T18:51:03.188Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://beaufortscgop.com/documents/</loc>
-    <lastmod>2026-12-31T13:49:17.151Z</lastmod>
+    <lastmod>2026-12-31T18:50:57.403Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://beaufortscgop.com/about/</loc>
-    <lastmod>2026-12-31T13:49:03.962Z</lastmod>
+    <loc>https://beaufortscgop.com/issues/</loc>
+    <lastmod>2026-12-31T18:50:54.912Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://beaufortscgop.com/2026-election/</loc>
-    <lastmod>2026-12-31T13:48:57.252Z</lastmod>
+    <lastmod>2026-12-31T18:50:52.397Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://beaufortscgop.com/events/2027-q1-business-meeting/</loc>
+    <lastmod>2026-12-31T18:50:49.879Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://beaufortscgop.com/events/</loc>
+    <lastmod>2026-12-31T18:50:47.220Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://beaufortscgop.com/joinus/</loc>
+    <lastmod>2026-12-31T18:50:44.825Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://beaufortscgop.com/voter-center/</loc>
+    <lastmod>2026-12-31T18:50:42.290Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://beaufortscgop.com/getinvolved/</loc>
+    <lastmod>2026-12-31T18:50:39.469Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://beaufortscgop.com/elected-officials/</loc>
+    <lastmod>2026-12-31T18:50:37.148Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://beaufortscgop.com/about/</loc>
+    <lastmod>2026-12-31T18:50:34.327Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
