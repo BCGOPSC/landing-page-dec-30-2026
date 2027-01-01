@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://beaufortscgop.com/issues/</loc>
+    <lastmod>2027-01-01T04:37:46.994Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://beaufortscgop.com/getinvolved/</loc>
     <lastmod>2027-01-01T04:37:40.730Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -43,11 +48,6 @@
   <url>
     <loc>https://beaufortscgop.com/</loc>
     <lastmod>2027-01-01T04:36:51.069Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://beaufortscgop.com/issues/</loc>
-    <lastmod>2027-01-01T04:30:33.573Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
