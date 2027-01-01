@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://beaufortscgop.com/2026-election/</loc>
+    <lastmod>2027-01-01T04:36:57.089Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://beaufortscgop.com/</loc>
     <lastmod>2027-01-01T04:36:51.069Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -18,11 +23,6 @@
   <url>
     <loc>https://beaufortscgop.com/elected-officials/</loc>
     <lastmod>2027-01-01T04:33:27.395Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://beaufortscgop.com/2026-election/</loc>
-    <lastmod>2027-01-01T04:33:21.780Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
